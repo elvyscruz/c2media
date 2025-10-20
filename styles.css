@@ -203,15 +203,16 @@ body {
     transform: translateY(-2px);
 }
 
-.btn-whatsapp {
-    background: #25d366;
+
+.btn-schedule-call {
+    background: var(--primary-color);
     color: white;
     width: 100%;
     justify-content: center;
 }
 
-.btn-whatsapp:hover {
-    background: #128c7e;
+.btn-schedule-call:hover {
+    background: #172554;
     transform: translateY(-2px);
 }
 
@@ -515,7 +516,7 @@ body {
     color: var(--text-light);
 }
 
-.whatsapp-button {
+.schedule-call-button {
     margin-top: 1rem;
 }
 

@@ -216,17 +216,18 @@ function animateCounter(element, target, duration = 2000) {
     }, 16);
 }
 
-// WhatsApp Click Tracking
-document.querySelectorAll('a[href*="wa.me"]').forEach(link => {
+
+// Schedule Call Click Tracking
+document.querySelectorAll('a[href*="calendly.com"]').forEach(link => {
     link.addEventListener('click', function(e) {
-        // Track WhatsApp clicks (for analytics)
-        console.log('WhatsApp clicked');
+        // Track schedule call clicks (for analytics)
+        console.log('Schedule call clicked');
 
         // You can add analytics tracking here
         if (typeof gtag !== 'undefined') {
-            gtag('event', 'whatsapp_click', {
+            gtag('event', 'schedule_call_click', {
                 'event_category': 'Contact',
-                'event_label': 'WhatsApp Button'
+                'event_label': 'Schedule Call Button'
             });
         }
     });
